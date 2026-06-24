@@ -1,0 +1,13 @@
+{
+  "btc_final": 575.9155,
+  "gold_final": 457.5981,
+  "combined": 1033.5136,
+  "btc_return_pct": 15.1831,
+  "gold_return_pct": -8.4804,
+  "combined_return_pct": 3.3514,
+  "n_btc_buys": 75,
+  "n_btc_sells": 26,
+  "n_gold_buys": 46,
+  "n_gold_sells": 15,
+  "paper_target_combined": 216133.0
+}

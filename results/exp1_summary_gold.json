@@ -1,0 +1,16 @@
+{
+  "asset": "gold",
+  "n_observations": 1430,
+  "start_date": "2016-01-04",
+  "end_date": "2021-09-10",
+  "u_n": 4,
+  "u_n_rise": 4,
+  "u_n_fall": 3,
+  "M_u09": 0.013741967996876181,
+  "M_u05": 0.004559360957365191,
+  "M_d01": -0.015787374554071122,
+  "total_rise_streaks": 375,
+  "total_fall_streaks": 375,
+  "max_rise_streak": 11,
+  "max_fall_streak": 9
+}

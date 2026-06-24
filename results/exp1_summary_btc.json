@@ -1,0 +1,16 @@
+{
+  "asset": "btc",
+  "n_observations": 2080,
+  "start_date": "2016-01-01",
+  "end_date": "2021-09-10",
+  "u_n": 4,
+  "u_n_rise": 4,
+  "u_n_fall": 3,
+  "M_u09": 0.06038914956216736,
+  "M_u05": 0.01566675412969759,
+  "M_d01": -0.0680879713768728,
+  "total_rise_streaks": 541,
+  "total_fall_streaks": 542,
+  "max_rise_streak": 13,
+  "max_fall_streak": 7
+}

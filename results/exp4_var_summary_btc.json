@@ -1,0 +1,10 @@
+{
+  "asset": "btc",
+  "static_var_95": 0.06241270007559896,
+  "static_var_99": 0.10648332182602167,
+  "breach_rate_95": 0.06570512820512821,
+  "breach_rate_99": 0.011217948717948718,
+  "n_test_days": 624,
+  "n_breaches_95": 41,
+  "n_breaches_99": 7
+}

@@ -1,0 +1,22 @@
+{
+  "initial_gold": 500.0,
+  "initial_btc": 500.0,
+  "initial_combined": 1000.0,
+  "final_gold": 412.2061551338944,
+  "final_btc": 350.62092617114274,
+  "combined_final_value": 762.8270813050372,
+  "final_combined": 762.8270813050372,
+  "profit_gold": -87.79384486610559,
+  "profit_btc": -149.37907382885726,
+  "profit_combined": -237.17291869496285,
+  "return_pct_gold": -17.558768973221117,
+  "return_pct_btc": -29.87581476577145,
+  "combined_return_pct": -23.717291869496286,
+  "return_pct_combined": -23.717291869496286,
+  "n_buy_gold": 153.0,
+  "n_buy_btc": 236.0,
+  "n_sell_gold": 97.0,
+  "n_sell_btc": 156.0,
+  "n_var_blocks_gold": 30.0,
+  "n_var_blocks_btc": 45.0
+}

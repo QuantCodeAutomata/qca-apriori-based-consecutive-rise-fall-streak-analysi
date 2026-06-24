@@ -1,0 +1,10 @@
+{
+  "asset": "gold",
+  "static_var_95": 0.012053894547802828,
+  "static_var_99": 0.019186537448476117,
+  "breach_rate_95": 0.06293706293706294,
+  "breach_rate_99": 0.013986013986013986,
+  "n_test_days": 429,
+  "n_breaches_95": 27,
+  "n_breaches_99": 6
+}
